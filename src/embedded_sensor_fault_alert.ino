@@ -1,7 +1,4 @@
-// Embedded Sensor Monitoring and Fault Alert System
-// Simulated using Arduino Uno and potentiometer sensor input
-
-const int sensorPin = A0;
+ const int sensorPin = A0;
 
 const int greenLed = 2;
 const int yellowLed = 3;
